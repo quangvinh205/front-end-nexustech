@@ -21,81 +21,97 @@
 <body class="bg-surface text-on-surface">
   <div id="site-header"></div>
   <main class="w-100 bg-surface nx-main-offset">
-    <div class="d-flex flex-column w-100 nx-space-y-3">
+    <div class="d-flex flex-column w-100">
       <!-- SECTION 1: HERO SHOWCASE & QUICK PROMOS -->
-      <section class="container-xl mx-auto px-4 px-md-4 w-100 pt-4 pb-5 mb-3">
+      <section class="container-xl mx-auto px-4 px-md-4 w-100 pt-3 pb-3">
         <div class="d-grid nx-cols-12 gap-4 align-items-stretch">
           <!-- Main Hero Showcase (8 Cols) -->
           <div
-            class="nx-span-12 nx-span-lg-8 nx-hero-navy rounded-5 p-5 p-lg-5 position-relative overflow-hidden d-flex flex-column justify-content-between shadow">
-            <div class="position-relative z-1 d-flex flex-column gap-3 nx-max-w-xl">
-              <div class="d-flex align-items-center gap-2 flex-wrap">
-                <span
-                  class="bg-primary text-on-primary nx-label-sm px-3 py-1 rounded-pill text-uppercase fw-bold shadow-sm">Độc
-                  quyền Nexus Tech</span>
-                <span
-                  class="nx-label-sm px-2 py-1 rounded-pill fw-bold d-flex align-items-center gap-1"
-                  style="background: rgba(249, 115, 22, 0.22); color: #fdba74; border: 1px solid rgba(253, 186, 116, 0.3);">
-                  <span class="material-symbols-outlined nx-icon-14">auto_awesome</span> Kỷ nguyên AI PC</span>
+            class="nx-span-12 nx-span-lg-8 nx-hero-navy rounded-5 p-4 p-lg-5 position-relative overflow-hidden d-flex align-items-center shadow">
+            <div class="position-relative z-1 w-100 d-grid nx-cols-12 gap-4 align-items-stretch">
+              <!-- Left Column: Headline, Highlights & CTAs -->
+              <div class="nx-span-12 nx-span-lg-7 d-flex flex-column justify-content-between gap-3">
+                <div class="d-flex flex-column gap-3">
+                  <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span
+                      class="bg-primary text-on-primary nx-label-sm px-3 py-1 rounded-pill text-uppercase fw-bold shadow-sm">Độc
+                      quyền Nexus Tech</span>
+                    <span
+                      class="nx-label-sm px-2 py-1 rounded-pill fw-bold d-flex align-items-center gap-1"
+                      style="background: rgba(249, 115, 22, 0.22); color: #fdba74; border: 1px solid rgba(253, 186, 116, 0.3);">
+                      <span class="material-symbols-outlined nx-icon-14">auto_awesome</span> Kỷ nguyên AI PC</span>
+                  </div>
+                  <h1 class="nx-font-display nx-headline-lg nx-display text-white lh-1 mb-0">
+                    KỶ NGUYÊN AI PC<br><span class="fw-bolder" style="color: #38bdf8;">SỨC MẠNH VƯỢT TRỘI</span>
+                  </h1>
+                  <p class="nx-body-md lh-base mb-0" style="color: rgba(226, 232, 240, 0.86);">
+                    Trang bị NPU chuyên dụng thế hệ mới, tái định hình tốc độ sáng tạo nội dung và hiệu năng gaming đỉnh cao
+                    không độ trễ.
+                  </p>
+                  <!-- 3 Key Spec Highlights -->
+                  <div class="d-grid nx-cols-3 gap-2 pt-1">
+                    <div class="p-2 px-3 rounded-3" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(56, 189, 248, 0.2);">
+                      <div class="nx-font-display nx-title-md fw-bolder" style="color: #38bdf8;">45+ TOPS</div>
+                      <div class="nx-label-sm" style="color: rgba(226, 232, 240, 0.72);">NPU AI Chuyên dụng</div>
+                    </div>
+                    <div class="p-2 px-3 rounded-3" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(56, 189, 248, 0.2);">
+                      <div class="nx-font-display nx-title-md fw-bolder text-white">240Hz</div>
+                      <div class="nx-label-sm" style="color: rgba(226, 232, 240, 0.72);">OLED 0.2ms DCI-P3</div>
+                    </div>
+                    <div class="p-2 px-3 rounded-3" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(249, 115, 22, 0.28);">
+                      <div class="nx-font-display nx-title-md fw-bolder" style="color: #fb923c;">RTX 4090</div>
+                      <div class="nx-label-sm" style="color: rgba(226, 232, 240, 0.72);">16GB GDDR6</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column gap-3 pt-2">
+                  <div class="nx-hero-divider"></div>
+                  <div class="d-flex align-items-center gap-2 nx-label-sm text-white fw-medium">
+                    <span class="material-symbols-outlined nx-icon-18 flex-shrink-0" style="color: #fb923c;">card_giftcard</span>
+                    <span>Tặng kèm <strong style="color: #7dd3fc;">Balo ROG Ranger BP2701 Gaming</strong> trị giá
+                      3.500.000₫</span>
+                  </div>
+                  <!-- Hero Actions -->
+                  <div class="d-flex align-items-center gap-2 gap-sm-3 flex-wrap">
+                    <button
+                      class="px-4 py-2 bg-primary text-on-primary nx-label-lg rounded-4 shadow nx-hover-lift nx-transition d-flex align-items-center gap-2 text-nowrap">
+                      <span class="material-symbols-outlined nx-icon-20">shopping_cart_checkout</span>
+                      <span>Mua Ngay</span>
+                    </button>
+                    <button
+                      class="px-4 py-2 bg-white-soft text-white border border-white border-opacity-25 nx-label-lg rounded-4 nx-hover-lift nx-transition d-flex align-items-center gap-2 text-nowrap">
+                      <span class="material-symbols-outlined nx-icon-20" style="color: #7dd3fc;">explore</span>
+                      <span>Khám Phá Thêm</span>
+                    </button>
+                  </div>
+                </div>
               </div>
-              <h1
-                class="nx-font-display nx-headline-lg nx-display text-white lh-1 mt-1">
-                KỶ NGUYÊN AI PC <br><span class="fw-bolder" style="color: #38bdf8;">SỨC MẠNH VƯỢT TRỘI</span>
-              </h1>
-              <p class="nx-body-lg nx-line-clamp-2 lh-base" style="color: rgba(226, 232, 240, 0.88);">
-                Trang bị NPU chuyên dụng thế hệ mới, tái định hình tốc độ sáng tạo nội dung và hiệu năng gaming đỉnh cao
-                không độ trễ.
-              </p>
-              <!-- Featured Laptop Specs Highlight (Seamless with glowing gradient divider) -->
-              <div class="nx-hero-divider mt-1"></div>
-              <div
-                class="py-2 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
-                <div>
-                  <div class="nx-label-sm text-uppercase fw-semibold" style="color: #7dd3fc;">Tâm điểm công nghệ 2025
-                  </div>
-                  <div class="nx-font-display nx-title-lg text-white fw-bold mt-1">ASUS ROG Zephyrus G16 OLED
-                  </div>
-                  <div class="d-flex flex-wrap align-items-center gap-2 mt-2 nx-label-sm text-white">
+              <!-- Right Column: Flagship Product Spotlight Card -->
+              <div class="nx-span-12 nx-span-lg-5 d-flex flex-column justify-content-between rounded-4 p-3 gap-3"
+                style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(56, 189, 248, 0.24); backdrop-filter: blur(8px);">
+                <!-- Large Product Showcase Image -->
+                <div class="nx-hero-img-glow rounded-4 overflow-hidden position-relative w-100" style="height: 215px;">
+                  <img alt="ASUS ROG Zephyrus G16 OLED" class="w-100 h-100 nx-object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5PM1jZFN081-My08pYrA0d_wxeCApbVi7NOvJgIarrIroSnPnORIjLPd5OGzxONLzZ6vcluIzW7xlGF7lEhMFRnciKY0457ErMVTlF293Wi6Rl7s0T112wrUG9-KhkUhdG0NNQ01Q4nJ-dvXk34UtaDJJtl6P3Aq9krAoMy77BNONyt-p16t_aTuoGNwBmgdAXvb4aVXSiy-GzJ0-0Il9LN8OHnGYBbcg53gPXA">
+                  <span class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded-pill nx-label-sm fw-bold text-white"
+                    style="background: rgba(9, 20, 38, 0.78); border: 1px solid rgba(56, 189, 248, 0.45); backdrop-filter: blur(6px);">Tâm điểm 2025</span>
+                  <span class="position-absolute top-0 end-0 m-2 bg-secondary text-white nx-label-sm px-2 py-1 rounded-2 fw-bold shadow-sm">-11%</span>
+                </div>
+                <!-- Product Info & Price -->
+                <div class="d-flex flex-column gap-2 px-1">
+                  <div class="nx-font-display nx-title-lg text-white fw-bold lh-sm">ASUS ROG Zephyrus G16 OLED</div>
+                  <div class="d-flex flex-wrap align-items-center gap-1 nx-label-sm text-white">
                     <span class="px-2 py-1 rounded-2" style="background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);">Core Ultra 9</span>
                     <span class="px-2 py-1 rounded-2" style="background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);">RTX 4090 16GB</span>
-                    <span class="px-2 py-1 rounded-2" style="background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);">240Hz 0.2ms</span>
+                    <span class="px-2 py-1 rounded-2" style="background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);">240Hz OLED</span>
                   </div>
-                </div>
-                <div class="text-sm-end flex-shrink-0">
-                  <div class="d-flex align-items-center justify-content-sm-end gap-2">
+                  <div class="nx-hero-divider my-1"></div>
+                  <div class="d-flex align-items-baseline justify-content-between gap-2 flex-wrap">
                     <span class="nx-label-md text-decoration-line-through" style="color: rgba(226, 232, 240, 0.6);">72.990.000₫</span>
-                    <span
-                      class="bg-secondary text-white nx-label-sm px-2 py-1 rounded-2 fw-bold">-11%</span>
+                    <span class="nx-font-display nx-price-hero nx-price-glow fw-bolder">64.990.000₫</span>
                   </div>
-                  <div class="nx-font-display nx-price-hero nx-price-glow fw-bolder mt-1">64.990.000₫</div>
                 </div>
               </div>
-              <div class="nx-hero-divider"></div>
-              <div class="d-flex align-items-center gap-2 nx-label-sm text-white fw-medium pt-1">
-                <span class="material-symbols-outlined nx-icon-18" style="color: #fb923c;">card_giftcard</span>
-                <span>Tặng kèm <strong style="color: #7dd3fc;">Balo ROG Ranger BP2701 Gaming</strong> trị giá
-                  3.500.000₫</span>
-              </div>
-              <!-- Hero Actions -->
-              <div class="d-flex align-items-center gap-3 mt-3 flex-wrap">
-                <button
-                  class="px-4 py-2 bg-primary text-on-primary nx-label-lg rounded-4 shadow nx-hover-lift nx-transition d-flex align-items-center gap-2">
-                  <span class="material-symbols-outlined nx-icon-20">shopping_cart_checkout</span>
-                  <span>Mua Ngay Nhận Quà</span>
-                </button>
-                <button
-                  class="px-4 py-2 bg-white-soft text-white border border-white border-opacity-25 nx-label-lg rounded-4 nx-hover-lift nx-transition d-flex align-items-center gap-2">
-                  <span class="material-symbols-outlined nx-icon-20" style="color: #7dd3fc;">speed</span>
-                  <span>Khám phá AI Benchmark</span>
-                </button>
-              </div>
-            </div>
-            <!-- Product Image Overlap -->
-            <div
-              class="nx-hero-product-img nx-hero-img-glow rounded-4 overflow-hidden d-flex align-items-center justify-content-center">
-              <img alt="Close up studio shot of ASUS ROG Zephyrus G16 laptop with metallic finish, cybernetic LED strip, sleek vapor chamber coo" class="w-100 h-100 nx-object-cover"
-                data-alt="Close up studio shot of ASUS ROG Zephyrus G16 laptop with metallic finish, cybernetic LED strip, sleek vapor chamber cooling vents, crisp illuminated keyboard, high tech modern background with cyan ambient lighting"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5PM1jZFN081-My08pYrA0d_wxeCApbVi7NOvJgIarrIroSnPnORIjLPd5OGzxONLzZ6vcluIzW7xlGF7lEhMFRnciKY0457ErMVTlF293Wi6Rl7s0T112wrUG9-KhkUhdG0NNQ01Q4nJ-dvXk34UtaDJJtl6P3Aq9krAoMy77BNONyt-p16t_aTuoGNwBmgdAXvb4aVXSiy-GzJ0-0Il9LN8OHnGYBbcg53gPXA">
             </div>
           </div>
           <!-- Side Feature Banners (4 Cols) -->
@@ -157,7 +173,7 @@
           </div>
         </div>
         <!-- Quick Trust Badges Strip -->
-        <div class="d-grid nx-cols-2 nx-cols-md-5 gap-3 mt-5">
+        <div class="d-grid nx-cols-2 nx-cols-md-5 gap-3 mt-4">
           <div class="bg-surface-lowest p-3 rounded-4 shadow-sm d-flex align-items-center gap-3">
             <div class="nx-box-11 rounded-4 bg-primary-soft text-primary d-flex align-items-center justify-content-center flex-shrink-0">
               <span class="material-symbols-outlined nx-icon-24">verified</span>
@@ -207,11 +223,11 @@
         </div>
       </section>
       <!-- SECTION 2: FLASH SALE GIỜ VÀNG CÔNG NGHỆ -->
-      <section class="w-100 bg-gradient-to-b py-5">
+      <section class="w-100 bg-gradient-to-b py-4">
         <div class="container-xl mx-auto px-4 px-md-4">
           <!-- Flash Sale Header with Live Countdown & Slots -->
           <div
-            class="bg-surface-lowest p-4 p-md-5 rounded-5 shadow-sm d-flex flex-column flex-md-row align-items-center justify-content-between gap-4 mb-5">
+            class="bg-surface-lowest p-3 p-md-4 rounded-5 shadow-sm d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 mb-4">
             <div class="d-flex align-items-center gap-4 flex-wrap">
               <div class="d-flex align-items-center gap-3">
                 <div
@@ -268,7 +284,7 @@
             <!-- Flash Item 1 -->
             <div
               class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between group position-relative">
-              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3.5">
+              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3">
                 <span
                   class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-icon-14 px-2 py-1 rounded-pill fw-bold z-1 shadow-sm">-14%</span>
                 <button aria-label="Lưu vào yêu thích"
@@ -310,7 +326,7 @@
             <!-- Flash Item 2 -->
             <div
               class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between group position-relative">
-              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3.5">
+              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3">
                 <span
                   class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-icon-14 px-2 py-1 rounded-pill fw-bold z-1 shadow-sm">-21%</span>
                 <button aria-label="Lưu vào yêu thích"
@@ -352,7 +368,7 @@
             <!-- Flash Item 3 -->
             <div
               class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between group position-relative">
-              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3.5">
+              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3">
                 <span
                   class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-icon-14 px-2 py-1 rounded-pill fw-bold z-1 shadow-sm">-19%</span>
                 <button aria-label="Lưu vào yêu thích"
@@ -394,7 +410,7 @@
             <!-- Flash Item 4 -->
             <div
               class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between group position-relative">
-              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3.5">
+              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3">
                 <span
                   class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-icon-14 px-2 py-1 rounded-pill fw-bold z-1 shadow-sm">-12%</span>
                 <button aria-label="Lưu vào yêu thích"
@@ -436,7 +452,7 @@
             <!-- Flash Item 5 -->
             <div
               class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between group position-relative">
-              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3.5">
+              <div class="position-relative w-100 rounded-4 bg-surface-low overflow-hidden mb-3">
                 <span
                   class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-icon-14 px-2 py-1 rounded-pill fw-bold z-1 shadow-sm">-22%</span>
                 <button aria-label="Lưu vào yêu thích"
@@ -479,8 +495,8 @@
         </div>
       </section>
       <!-- SECTION 3: DANH MỤC XU HƯỚNG & HỆ SINH THÁI CÔNG NGHỆ -->
-      <section class="container-xl mx-auto px-4 px-md-4 py-5 my-2 w-100">
-        <div class="d-flex align-items-end justify-content-between mb-5">
+      <section class="container-xl mx-auto px-4 px-md-4 py-4 w-100">
+        <div class="d-flex align-items-end justify-content-between mb-3">
           <div>
             <div class="nx-label-sm text-primary text-uppercase fw-bold">Hệ Sinh Thái Nexus
               Tech</div>
@@ -493,149 +509,133 @@
             <span class="material-symbols-outlined nx-icon-16">arrow_forward</span>
           </a>
         </div>
-        <div class="d-grid nx-cols-2 nx-cols-md-4 gap-4">
+        <div class="d-grid nx-cols-1 nx-cols-sm-2 nx-cols-lg-4 gap-3">
           <!-- Cat 1 -->
-          <a data-path="laptop" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="laptop" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">laptop_mac</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low p-1 overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Laptop AI &amp; Gaming" class="w-100 h-100 nx-object-contain nx-mix-multiply"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzua_SCrO1vQg2Zd0GYcJkSUP3cy0LfWxJWdFrIS-X2RHTk8n24tLck1aVlC5LBwrDhSeu_aY2nRK3grKZ9lYoj3M0AAi1mveC27wm1-vZolOGWh7QeHmsIW8XSUTn3xgZJU28WsG37BZiQjN-ttL7VJnyYL7Wu8Hbq2igDRzZjCz1aS3jT-aDnKs2uHqNIbHKMlJ1oooCyCJIpiHMhWkniIVWj-AhxY4pnrmTTg">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Laptop AI &amp; Gaming</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">140+ mẫu có
-                  sẵn</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Laptop AI &amp; Gaming</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">140+ mẫu có sẵn</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 2 -->
-          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="dien-thoai" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-secondary-soft text-secondary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">smartphone</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Smartphone &amp; Flagship" class="w-100 h-100 nx-object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3d0JmhLxOIviJO11CV9VeiiYQ19MboxtLbf1pJ8rpai6sE1dOvS4TPFDDJ6iv2WZE0gaMHT-LqdscmdJt7OTI0_Qmm7Kv-aSKrIZKL5sFZYF4GcX9VMDhWNs0yvbP3heBg-Ghj2I8GE0adoTs1TjtkpKNnK1HCsAb0VAYd2B_XuvhI_GHV9tFgFjejoIY6P6tE0x9FSTtRHDxnaViHHJjV1w97ofl0G2f8c0zoA">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Smartphone &amp; Flagship</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">85+ mẫu mới
-                  nhất</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Smartphone &amp; Flagship</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">85+ mẫu mới nhất</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 3 -->
-          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="man-hinh" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-tertiary-soft text-tertiary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">developer_board</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Linh kiện &amp; Water Cooling" class="w-100 h-100 nx-object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoF1oQfF5wW0ZLXcvIrNcAwb14esavo4ymDqUY5lzHDRRAl5Yy4j5N7G2kJ9GUshGgQ8liZ4sLQrFwA6WaZ86slqSGTSx6ZznKN4ws-PCFIQ2DY-7Km9euuPeTfLHRwb3yWnuXNiHQaduMS5rRkDro_dXSQV-68fvKNVbw-Q1UBMifCC59ry2uXUCv2w4LLPQq8AHAw4smHNmr_opwhhli7SFjgMeQaBKO6BCwmg">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Linh kiện &amp; Water Cooling</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">350+ linh
-                  kiện</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Linh kiện &amp; Water Cooling</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">350+ linh kiện</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 4 -->
-          <a data-path="man-hinh" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="man-hinh" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">monitor</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Màn hình Đồ họa &amp; Esports" class="w-100 h-100 nx-object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuASfaTRMe3w_UsBADVh12UXA0HOeyVBMHOzqwZ-MImXaJyqvbkpwSUVmviNuuw9KLKQ3nxPTgsE62l99_emnP5boqp4u3sJQ5kn7hw0EUHvDdU_BwDWiJ-ELHTcVcZuOjE8Iyc2O3rKMch99NY8vHemKTUNZh_IbooEiVOXlQezxXOR5FiyGKstB_HC5m9qNbhn2rh-A6jbkuvSM4Sub2uTr6HmlabCyImEKx13cA">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Màn hình Đồ họa &amp; Esports</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">90+ sản phẩm
-                  4K/2K</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Màn hình Đồ họa &amp; Esports</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">90+ sản phẩm 4K/2K</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 5 -->
-          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="phu-kien" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-secondary-soft text-secondary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">headphones</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Âm thanh Hi-Res &amp; Studio" class="w-100 h-100 nx-object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfnrn71092nxL8XLYQJjhx1dH9bgqLjBoGDna_X5PUt9FQoFdRCrLp1arpCP-C5c6DEJZXDrNxQTTOfAon8WB96HsSIuims2MGHqVWzXQTnv8Fzxmimbfs8V-dYd-cR3p7W7dr_I0Js5uDdb6e9ALPBc_ZSHfH00_xPMBqWz58X5EppcIUlPIHpB9-CoWaPVRALH9t3UQy7obq7xjQ9GQVf5jtu8lDGhMHlV9q9g">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Âm thanh Hi-Res &amp; Studio</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">110+ loa
-                  &amp; tai nghe</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Âm thanh Hi-Res &amp; Studio</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">110+ loa &amp; tai nghe</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 6 -->
-          <a data-path="phu-kien" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="phu-kien" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-tertiary-soft text-tertiary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">keyboard</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low p-1 overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Bàn phím cơ &amp; Gear Gaming" class="w-100 h-100 nx-object-contain nx-mix-multiply"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFlq5fKVd4CZHydKnTFQh4LJqPlLV8gtBkZsLJfALeMzb1_KpNqJenOlcsnQkkiSEElF_OywpmRdGpqI-cUYLFWhl-NvzfcmtWaoHYjS6TbcVhu5MsCDIxZeRgb7YcIyLUb2i9GDKqL-2bxD8r80o5GWICRfkwSYTf9qlqYq6dX5JzpidjmTHVtSz2Koineqkukd-WjeFWuCs23eY-vt-G1kP2pi2rYbF865sUYQ">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Bàn phím cơ &amp; Gear Gaming</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">220+ phụ
-                  kiện</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Bàn phím cơ &amp; Gear Gaming</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">220+ phụ kiện</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 7 -->
-          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">home_iot_device</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="Smart Home &amp; Camera AI" class="w-100 h-100 nx-object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdAknx8tnv_OnL2Eke6mF03_pC2G_NGD4O3FSbkhSN5Enc8ajjGb25vBetAYgYanLgJHeApY53nqYY2bvToOnGQ2DA0zYmhYd2wtnQitakJQchSFHTKuubOaGBklLpf8IhAXTXVKx_zolsxEwaQEUWUOXXZUT6jceRhu2k-28Y5aMxKJNDtWKaRMiMDaY5Ew6wMBoyEadgBYAU1mwLhwFXvLA_aBHlYIJxgWsnaQ">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">Smart Home &amp; Camera AI</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">75+ giải pháp
-                  tự động</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">Smart Home &amp; Camera AI</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">75+ giải pháp tự động</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
           <!-- Cat 8 -->
-          <a data-path="danh-muc-san-pham" class="bg-surface-lowest p-4 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between group"
+          <a data-path="phu-kien" class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-hover-lift nx-transition d-flex align-items-center justify-content-between gap-3 group text-decoration-none"
             href="#">
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="nx-box-12 rounded-4 bg-secondary-soft text-secondary d-flex align-items-center justify-content-center nx-transition flex-shrink-0">
-                <span class="material-symbols-outlined nx-icon-24">hard_drive</span>
+            <div class="d-flex align-items-center gap-3 nx-min-w-0">
+              <div class="nx-box-16 rounded-3 bg-surface-low p-1 overflow-hidden flex-shrink-0 border border-surface d-flex align-items-center justify-content-center">
+                <img loading="lazy" alt="SSD Tốc Độ Cao &amp; NAS" class="w-100 h-100 nx-object-contain nx-mix-multiply"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbOrmJMTe8433w4A_MwvrcIi-GIjBXEeua57BJgRjDDU1KfIoduRMl9_x3Pf4FDqWDpBAI8RIthGvHPriTLuBTY5IrnySrzw7OXe0dMK4QTiu6HVoKwDfoEdBC2US-lBP2JgWLuvtRxZrI_jcvqBOyNDN9NSYTox-NS5gNfAtUvGnKgbAQzL-sTnML57LwIqj2QuXNxWWZuR6P4FkgeAVjeUHb9TdEOJVLXP8J-g">
               </div>
-              <div>
-                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface">SSD Tốc Độ Cao &amp; NAS</h4>
-                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">60+ giải pháp
-                  lưu trữ</span>
+              <div class="nx-min-w-0">
+                <h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0 text-truncate">SSD Tốc Độ Cao &amp; NAS</h4>
+                <span class="nx-label-sm text-on-surface-variant fw-medium mt-1 d-block">60+ giải pháp lưu trữ</span>
               </div>
             </div>
-            <span
-              class="material-symbols-outlined text-outline nx-transition">chevron_right</span>
+            <span class="material-symbols-outlined text-outline flex-shrink-0 nx-transition">chevron_right</span>
           </a>
         </div>
       </section>
       <!-- SECTION 4: SIÊU PHẨM CÔNG NGHỆ NỔI BẬT (CURATED TABS & 8 RICH CARDS) -->
-      <section class="container-xl mx-auto px-4 px-md-4 py-5 my-2 w-100">
+      <section class="container-xl mx-auto px-4 px-md-4 py-4 w-100">
         <!-- Header with interactive tabs -->
-        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-5">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
           <div>
             <div class="nx-label-sm text-secondary text-uppercase fw-bold">Chọn Lọc Độc Bản
             </div>
@@ -710,7 +710,7 @@
                 Trả góp 0% chỉ từ 3.750.000₫/tháng
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -767,7 +767,7 @@
                 Trả góp 0% chỉ từ 2.490.000₫/tháng
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -824,7 +824,7 @@
                 Tặng củ sạc nhanh 45W &amp; ốp da chính hãng
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -880,7 +880,7 @@
                 Trả góp 0% chỉ từ 980.000₫/tháng
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -937,7 +937,7 @@
                 Bảo hành chính hãng 3 năm 1 đổi 1
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -994,7 +994,7 @@
                 Tặng màn hình gaming phụ 7 inch tích hợp vỏ case
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -1051,7 +1051,7 @@
                 Trả góp 0% chỉ từ 1.770.000₫/tháng
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -1107,7 +1107,7 @@
                 Tặng kèm DAC/AMP Fiio K7 trị giá 4.900.000₫
               </div>
               <button
-                class="w-100 mt-3.5 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
+                class="w-100 mt-3 py-2 bg-surface-low text-primary nx-label-md rounded-4 fw-bold d-flex align-items-center justify-content-center gap-2 nx-transition">
                 <span class="material-symbols-outlined nx-icon-18">add_shopping_cart</span>
                 <span>Thêm vào giỏ</span>
               </button>
@@ -1116,7 +1116,7 @@
         </div>
       </section>
       <!-- SECTION 5: GÓC TRẢI NGHIỆM BUILD PC THÔNG MINH (AI PC BUILDER TOOL PROMO WIDGET) -->
-      <section class="container-xl mx-auto px-3 px-md-4 py-5 my-3 w-100">
+      <section class="container-xl mx-auto px-3 px-md-4 py-4 w-100">
         <div
           class="nx-hero-navy rounded-5 p-4 p-lg-5 position-relative overflow-hidden shadow">
           <div class="d-grid nx-cols-1 nx-cols-lg-12 gap-4 gap-lg-5 align-items-center position-relative z-1">
@@ -1196,7 +1196,19 @@
             </div>
             <!-- Right Side Preview Infographic Card -->
             <div class="nx-span-lg-5 bg-surface-lowest p-4 rounded-4 shadow-lg d-flex flex-column gap-3 text-on-surface">
-              <div class="d-flex align-items-center justify-content-between pb-3 border-bottom border-surface">
+              <!-- Live PC Rig Preview Image -->
+              <div class="position-relative w-100 rounded-3 overflow-hidden bg-surface-low border border-surface" style="height: 165px;">
+                <span class="position-absolute top-0 start-0 m-2 badge rounded-pill bg-primary text-white fw-bold shadow-sm" style="font-size: 10px;">
+                  CẤU HÌNH ĐỀ XUẤT AI
+                </span>
+                <img
+                  id="ai-rig-img"
+                  loading="lazy"
+                  alt="NEXUS AI-Rig Pro X Custom PC"
+                  class="w-100 h-100 nx-object-cover nx-transition"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW8PNULWaP7tcBzvcdqc1aIHoUq68hFR9jaWjUdtEsXXHTvCIkxBXLCm8lWcweCPo1iSOmTv-BEofsZdr1pvdJiwpoROnDJmdUcgE8dV1UHsdk8Lemf6A0FNK6f7yAVJdMeGBGAqnPOAOpr7aBHOYDdbfhAMllCrZB54qIj2Enogf2HXNhsBpS_vNP5GwrxSt66bSTKJC4MkEm2QrzJJ4P6hXjtwzxVrPqzznF4A">
+              </div>
+              <div class="d-flex align-items-center justify-content-between pb-2 border-bottom border-surface">
                 <div>
                   <span class="nx-label-sm text-outline text-uppercase fw-semibold d-block">Cấu hình mô phỏng nhanh</span>
                   <div class="nx-font-display nx-title-lg fw-bold text-on-surface mt-1" id="ai-rig-name">NEXUS AI-Rig Pro X</div>
@@ -1240,11 +1252,11 @@
         </div>
       </section>
       <!-- SECTION 6: ĐÁNH GIÁ KHÁCH HÀNG & TIN TỨC CÔNG NGHỆ (TECH NEWS & REVIEWS) -->
-      <section class="container-xl mx-auto px-4 px-md-4 py-5 my-2 w-100">
+      <section class="container-xl mx-auto px-4 px-md-4 py-4 w-100">
         <div class="d-grid nx-cols-1 nx-cols-lg-12 gap-4 gap-lg-5">
           <!-- Tech News Articles (7 Cols) -->
-          <div class="nx-span-lg-7 d-flex flex-column justify-content-between">
-            <div class="d-flex align-items-center justify-content-between mb-5">
+          <div class="nx-span-lg-7 d-flex flex-column">
+            <div class="d-flex align-items-center justify-content-between mb-3">
               <div>
                 <div class="nx-label-sm text-primary text-uppercase fw-bold">Góc Đọc Công
                   Nghệ</div>
@@ -1338,8 +1350,8 @@
             </div>
           </div>
           <!-- Verified Buyer Reviews (5 Cols) -->
-          <div class="nx-span-lg-5 d-flex flex-column justify-content-between">
-            <div class="mb-5">
+          <div class="nx-span-lg-5 d-flex flex-column">
+            <div class="mb-3">
               <div class="nx-label-sm text-secondary text-uppercase fw-bold">Cộng Đồng Khách
                 Hàng</div>
               <h2 class="nx-font-display nx-headline-md text-on-surface fw-bolder mt-1">Trải Nghiệm Thực Tế</h2>
@@ -1412,9 +1424,44 @@
                       style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
                   </div>
                 </div>
-                <p class="nx-body-md text-on-surface-variant fst-italic lh-base">
+                <p class="nx-body-md text-on-surface-variant fst-italic lh-base mb-0">
                   "Dùng công cụ AI gợi ý cấu hình trên web xong nhân viên gọi điện xác nhận lại để đi dây tản nước thẩm
                   mỹ miễn phí. PC chạy mát rượi, render Blender cực nhanh. Rất đáng đồng tiền."
+                </p>
+              </div>
+              <!-- Review 3 (Balances 3 articles on left) -->
+              <div class="bg-surface-lowest p-4 rounded-4 shadow-sm d-flex flex-column justify-content-between gap-3">
+                <div class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex align-items-center gap-3">
+                    <div
+                      class="nx-box-11 rounded-pill bg-tertiary-soft text-primary d-flex align-items-center justify-content-center fw-bold nx-font-display">
+                      MA
+                    </div>
+                    <div>
+                      <div class="nx-font-display nx-body-md fw-bold text-on-surface d-flex align-items-center gap-1">
+                        <span>Nguyễn Minh Anh</span>
+                        <span class="material-symbols-outlined nx-icon-16 text-primary"
+                          title="Đã mua hàng chính hãng">verified</span>
+                      </div>
+                      <span class="nx-label-sm text-outline mt-1 d-block">Đã mua MacBook Pro 16" M3 Max</span>
+                    </div>
+                  </div>
+                  <div class="d-flex text-secondary-container">
+                    <span class="material-symbols-outlined nx-icon-18"
+                      style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+                    <span class="material-symbols-outlined nx-icon-18"
+                      style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+                    <span class="material-symbols-outlined nx-icon-18"
+                      style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+                    <span class="material-symbols-outlined nx-icon-18"
+                      style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+                    <span class="material-symbols-outlined nx-icon-18"
+                      style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+                  </div>
+                </div>
+                <p class="nx-body-md text-on-surface-variant fst-italic lh-base mb-0">
+                  "Thu cũ đổi mới trợ giá cao hơn mặt bằng chung, kiểm tra máy cũ nhanh gọn tại showroom Q.1. Đóng gói
+                  cẩn thận, bảo hành điện tử kích hoạt ngay khi thanh toán."
                 </p>
               </div>
             </div>

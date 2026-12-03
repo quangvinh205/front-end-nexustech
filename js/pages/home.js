@@ -75,6 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
     gaming: {
       name: "NEXUS AI-Rig Pro X",
       score: "Điểm số: 9.8/10",
+      img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCW8PNULWaP7tcBzvcdqc1aIHoUq68hFR9jaWjUdtEsXXHTvCIkxBXLCm8lWcweCPo1iSOmTv-BEofsZdr1pvdJiwpoROnDJmdUcgE8dV1UHsdk8Lemf6A0FNK6f7yAVJdMeGBGAqnPOAOpr7aBHOYDdbfhAMllCrZB54qIj2Enogf2HXNhsBpS_vNP5GwrxSt66bSTKJC4MkEm2QrzJJ4P6hXjtwzxVrPqzznF4A",
       cpu: "Intel Core i7-14700K (20 Cores)",
       gpu: "MSI RTX 4070 Ti Super 16GB",
       ram: "Corsair Vengeance 32GB DDR5 6000MHz",
@@ -85,6 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
     render: {
       name: "NEXUS Creator Studio 3D",
       score: "Điểm số: 9.9/10",
+      img: "https://lh3.googleusercontent.com/aida-public/AB6AXuAdAknx8tnv_OnL2Eke6mF03_pC2G_NGD4O3FSbkhSN5Enc8ajjGb25vBetAYgYanLgJHeApY53nqYY2bvToOnGQ2DA0zYmhYd2wtnQitakJQchSFHTKuubOaGBklLpf8IhAXTXVKx_zolsxEwaQEUWUOXXZUT6jceRhu2k-28Y5aMxKJNDtWKaRMiMDaY5Ew6wMBoyEadgBYAU1mwLhwFXvLA_aBHlYIJxgWsnaQ",
       cpu: "AMD Ryzen 9 9950X (16 Cores)",
       gpu: "ASUS ProArt RTX 4080 Super 16GB",
       ram: "G.Skill Trident Z5 64GB DDR5 6400MHz",
@@ -95,6 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ai: {
       name: "NEXUS DeepLearn Tensor",
       score: "Điểm số: 10/10",
+      img: "https://lh3.googleusercontent.com/aida-public/AB6AXuAoF1oQfF5wW0ZLXcvIrNcAwb14esavo4ymDqUY5lzHDRRAl5Yy4j5N7G2kJ9GUshGgQ8liZ4sLQrFwA6WaZ86slqSGTSx6ZznKN4ws-PCFIQ2DY-7Km9euuPeTfLHRwb3yWnuXNiHQaduMS5rRkDro_dXSQV-68fvKNVbw-Q1UBMifCC59ry2uXUCv2w4LLPQq8AHAw4smHNmr_opwhhli7SFjgMeQaBKO6BCwmg",
       cpu: "Intel Core Ultra 9 285K (24 Cores)",
       gpu: "ROG Strix RTX 4090 OC 24GB",
       ram: "Corsair Dominator 96GB DDR5 6000MHz",
@@ -105,6 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
     office: {
       name: "NEXUS Silent Pro Compact",
       score: "Điểm số: 9.6/10",
+      img: "https://lh3.googleusercontent.com/aida-public/AB6AXuASfaTRMe3w_UsBADVh12UXA0HOeyVBMHOzqwZ-MImXaJyqvbkpwSUVmviNuuw9KLKQ3nxPTgsE62l99_emnP5boqp4u3sJQ5kn7hw0EUHvDdU_BwDWiJ-ELHTcVcZuOjE8Iyc2O3rKMch99NY8vHemKTUNZh_IbooEiVOXlQezxXOR5FiyGKstB_HC5m9qNbhn2rh-A6jbkuvSM4Sub2uTr6HmlabCyImEKx13cA",
       cpu: "Intel Core Ultra 5 245K (14 Cores)",
       gpu: "Intel Arc Integrated / RTX 4060 8GB",
       ram: "Kingston Fury Beast 32GB DDR5",
@@ -120,6 +124,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const el = document.getElementById(id);
       if (el) el.textContent = val;
     };
+    const imgEl = document.getElementById("ai-rig-img");
+    if (imgEl && p.img) {
+      imgEl.src = p.img;
+      imgEl.alt = p.name;
+    }
     set("ai-rig-name", p.name);
     set("ai-rig-score", p.score);
     set("ai-rig-cpu", budgetMillions >= 90 ? "Intel Core Ultra 9 285K (24 Cores)" : p.cpu);

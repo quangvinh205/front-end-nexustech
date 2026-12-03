@@ -14,7 +14,7 @@
 <span class="text-outline-variant fw-medium">/</span>
 <a data-path="laptop" class="nx-hover-primary nx-transition" href="#">Laptop Gaming</a>
 <span class="text-outline-variant fw-medium">/</span>
-<span class="text-on-surface fw-semibold text-truncate nx-max-w-xs sm:max-w-md">ASUS ROG Zephyrus G16 OLED (2025) GU605</span>
+<span class="text-on-surface fw-semibold text-truncate nx-max-w-md">ASUS ROG Zephyrus G16 OLED (2025) GU605</span>
 </nav>
 <div class="d-none d-md-flex align-items-center gap-3 nx-label-md flex-shrink-0">
 <span class="d-flex align-items-center gap-1 text-primary">
@@ -30,12 +30,12 @@
 </div>
 </div>
 <!-- Main Showcase & Buy Box Section -->
-<section class="w-100 container-xl mx-auto px-3 px-md-4 py-5">
+<section class="w-100 container-xl mx-auto px-3 px-md-4 py-4">
 <div class="d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-start">
 <!-- Left Column: Gallery & High-Tech Views (5 Cols) -->
 <div class="nx-span-lg-5 d-flex flex-column gap-3 nx-sticky-sidebar">
 <!-- Main Image Container -->
-<div class="position-relative w-100 rounded-4 bg-surface-lowest shadow overflow-hidden d-flex align-items-center justify-content-center p-4 group">
+<div class="position-relative w-100 rounded-4 bg-surface-lowest shadow overflow-hidden d-flex align-items-center justify-content-center p-4 group" style="height: 410px;">
 <!-- Ambient Cyan Glow -->
 <div class="nx-glow-orb w-60 nx-h-60 bg-primary-soft"></div>
 <div class="nx-glow-orb w-60 nx-h-60 bg-secondary-soft"></div>
@@ -145,10 +145,10 @@
 <div class="bg-surface-lowest rounded-4 p-4 shadow-sm d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
 <div class="d-flex flex-column">
 <div class="d-flex align-items-baseline gap-3 flex-wrap">
-<span class="font-display-mobile text-display-mobile text-primary fw-bold">
+<span class="nx-font-display nx-price-hero fw-bolder" id="pdp-main-price" style="color: #ea580c;">
                 74.990.000₫
               </span>
-<span class="nx-body-lg text-outline text-decoration-line-through">
+<span class="nx-body-lg text-outline text-decoration-line-through" id="pdp-original-price">
                 84.990.000₫
               </span>
 <span class="bg-secondary-soft text-secondary nx-label-sm fw-bold px-2 py-1 rounded-pill">
@@ -174,17 +174,17 @@
 <div class="d-flex flex-column gap-2">
 <div class="d-flex justify-content-between align-items-center nx-label-md">
 <span class="fw-bold text-on-surface">Vi xử lý (CPU):</span>
-<span class="text-primary fw-medium">Intel Core Ultra 9 185H (AI NPU tích hợp)</span>
+<span class="text-primary fw-medium" id="pdp-cpu-label">Intel Core Ultra 9 185H (AI NPU tích hợp)</span>
 </div>
-<div class="d-grid nx-cols-2 gap-3">
-<button class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
+<div class="d-grid nx-cols-2 gap-3" data-config-group="cpu">
+<button type="button" data-delta="0" data-label="Intel Core Ultra 9 185H" class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-bold">Intel Core Ultra 9 185H</span>
-<span class="material-symbols-outlined text-primary nx-icon-18">check_circle</span>
+<span class="material-symbols-outlined text-primary nx-icon-18 config-check">check_circle</span>
 </div>
 <span class="nx-body-sm text-on-surface-variant mt-1">16 nhân 22 luồng, up to 5.1GHz • Bản cao cấp nhất</span>
 </button>
-<button class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
+<button type="button" data-delta="-6000000" data-label="Intel Core Ultra 7 155H" class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-semibold">Intel Core Ultra 7 155H</span>
 <span class="nx-label-sm text-outline">-6.000.000₫</span>
@@ -197,17 +197,17 @@
 <div class="d-flex flex-column gap-2">
 <div class="d-flex justify-content-between align-items-center nx-label-md">
 <span class="fw-bold text-on-surface">Card đồ họa (GPU):</span>
-<span class="text-primary fw-medium">NVIDIA GeForce RTX 4080 (12GB GDDR6)</span>
+<span class="text-primary fw-medium" id="pdp-gpu-label">NVIDIA GeForce RTX 4080 (12GB GDDR6)</span>
 </div>
-<div class="d-grid nx-cols-2 gap-3">
-<button class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
+<div class="d-grid nx-cols-2 gap-3" data-config-group="gpu">
+<button type="button" data-delta="0" data-label="RTX 4080 12GB" class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-bold">RTX 4080 12GB GDDR6</span>
-<span class="material-symbols-outlined text-primary nx-icon-18">check_circle</span>
+<span class="material-symbols-outlined text-primary nx-icon-18 config-check">check_circle</span>
 </div>
 <span class="nx-body-sm text-on-surface-variant mt-1">TGP 115W + Dynamic Boost • Tối ưu 3D &amp; AI Studio</span>
 </button>
-<button class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
+<button type="button" data-delta="-12000000" data-label="RTX 4070 8GB" class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-semibold">RTX 4070 8GB GDDR6</span>
 <span class="nx-label-sm text-outline">-12.000.000₫</span>
@@ -222,15 +222,15 @@
 <span class="fw-bold text-on-surface">RAM &amp; Bộ nhớ lưu trữ:</span>
 <span class="text-outline">LPDDR5X 7467MHz + PCIe 4.0 NVMe M.2</span>
 </div>
-<div class="d-grid nx-cols-2 gap-3">
-<button class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
+<div class="d-grid nx-cols-2 gap-3" data-config-group="ram">
+<button type="button" data-delta="0" data-label="32GB RAM + 1TB SSD" class="config-btn active p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-bold">32GB RAM + 1TB SSD</span>
-<span class="material-symbols-outlined text-primary nx-icon-18">check_circle</span>
+<span class="material-symbols-outlined text-primary nx-icon-18 config-check">check_circle</span>
 </div>
 <span class="nx-body-sm text-on-surface-variant mt-1">Tiêu chuẩn Flagship (Khuyên dùng)</span>
 </button>
-<button class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
+<button type="button" data-delta="8500000" data-label="64GB RAM + 2TB SSD" class="config-btn p-3 rounded-4 text-start nx-transition bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-hover-bg-high">
 <div class="d-flex align-items-center justify-content-between">
 <span class="nx-font-display nx-title-md text-on-surface fw-semibold">64GB RAM + 2TB SSD</span>
 <span class="nx-label-sm text-primary fw-bold">+8.500.000₫</span>
@@ -240,14 +240,14 @@
 </div>
 </div>
 <!-- Colorway Options -->
-<div class="d-flex align-items-center gap-3">
+<div class="d-flex align-items-center gap-3 flex-wrap">
 <span class="fw-bold text-on-surface nx-label-md">Màu sắc máy:</span>
-<div class="d-flex align-items-center gap-3">
-<button class="d-flex align-items-center gap-2 px-3 py-1 rounded-pill bg-surface-high text-on-surface nx-label-md fw-semibold shadow-sm">
+<div class="d-flex align-items-center gap-2 flex-wrap" data-config-group="color">
+<button type="button" data-label="Eclipse Gray" class="nx-color-btn active d-flex align-items-center gap-2 px-3 py-2 rounded-pill bg-surface-lowest text-on-surface nx-label-md fw-semibold shadow-sm nx-transition">
 <span class="nx-w-4 nx-h-4 rounded-pill nx-swatch-eclipse border border-surface d-inline-block"></span>
 <span>Eclipse Gray (Xám Nhật Thực)</span>
 </button>
-<button class="d-flex align-items-center gap-2 px-3 py-1 rounded-pill bg-surface-lowest nx-hover-bg-high text-on-surface nx-label-md fw-medium shadow-sm nx-transition">
+<button type="button" data-label="Platinum White" class="nx-color-btn d-flex align-items-center gap-2 px-3 py-2 rounded-pill bg-surface-lowest nx-hover-bg-high text-on-surface nx-label-md fw-medium shadow-sm nx-transition">
 <span class="nx-w-4 nx-h-4 rounded-pill nx-swatch-platinum border border-surface d-inline-block"></span>
 <span>Platinum White (Bạch Kim)</span>
 </button>
@@ -293,7 +293,7 @@
 <!-- Inventory Location Indicator -->
 <div class="d-flex align-items-center justify-content-between nx-body-sm p-3 rounded-4 bg-surface-low">
 <div class="d-flex align-items-center gap-2">
-<span class="w-2.5 h-2.5 rounded-pill bg-success"></span>
+<span class="rounded-pill bg-success flex-shrink-0" style="width: 10px; height: 10px;"></span>
 <span class="fw-medium text-on-surface">Còn hàng tại <strong class="text-primary fw-bold">12 chi nhánh</strong> TP.HCM &amp; Hà Nội</span>
 </div>
 <button class="text-primary fw-semibold nx-hover-underline nx-label-md d-flex align-items-center">
@@ -303,14 +303,14 @@
 </div>
 <!-- Purchase Action Buttons (CTA Grid) -->
 <div class="d-flex flex-column gap-3">
-<div class="d-grid nx-cols-1 nx-cols-sm-12 gap-3">
+<div class="d-grid nx-cols-1 nx-cols-md-12 gap-3">
 <!-- Buy Now Primary Action -->
-<button class="nx-span-sm-8 bg-primary text-on-primary nx-font-display nx-title-lg py-3 px-4 rounded-4 d-flex align-items-center justify-content-center gap-2 shadow nx-transition">
+<button class="nx-span-md-8 bg-primary text-on-primary nx-font-display nx-title-lg py-3 px-4 rounded-4 d-flex align-items-center justify-content-center gap-2 shadow nx-hover-lift nx-transition">
 <span class="material-symbols-outlined nx-icon-24">shopping_bag</span>
 <span>MUA NGAY (Giao 2h hoặc Nhận tại shop)</span>
 </button>
 <!-- Add to Cart Secondary Action -->
-<button class="nx-span-sm-4 bg-surface-lowest nx-hover-bg-high text-primary nx-font-display nx-title-md py-3 px-3 rounded-4 d-flex align-items-center justify-content-center gap-2 shadow-sm nx-transition nx-hover-bg-container">
+<button class="nx-span-md-4 bg-surface-lowest nx-hover-bg-high text-primary border border-primary nx-font-display nx-title-md py-3 px-3 rounded-4 d-flex align-items-center justify-content-center gap-2 shadow-sm nx-hover-lift nx-transition">
 <span class="material-symbols-outlined nx-icon-22 text-primary">add_shopping_cart</span>
 <span>Thêm vào giỏ</span>
 </button>
@@ -337,7 +337,7 @@
 </div>
 </section>
 <!-- Interactive Deep Dive Tabs Section (Middle Block) -->
-<section class="w-100 bg-surface-lowest py-5 mt-5">
+<section class="w-100 bg-surface-lowest py-4 mt-3">
 <div class="container-xl mx-auto px-3 px-md-4">
 <!-- Tabs Nav -->
 <div class="d-flex align-items-center justify-content-start gap-3 overflow-x-auto pb-3 border-bottom border-surface">
@@ -355,7 +355,7 @@
         </button>
 </div>
 <!-- Tab Content 1: Highlights & AI Tech -->
-<div class="tab-panel py-5" id="tab-highlights">
+<div class="tab-panel py-4" id="tab-highlights">
 <div class="d-grid nx-cols-1 nx-cols-md-2 nx-cols-lg-4 gap-4">
 <!-- Bento Feature 1 -->
 <div class="bg-surface rounded-4 p-4 d-flex flex-column justify-content-between shadow-sm position-relative overflow-hidden group">
@@ -415,7 +415,7 @@
 </div>
 </div>
 <!-- Visual Deep-Dive Banner -->
-<div class="mt-5 bg-surface rounded-4 p-5 shadow-sm d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-center">
+<div class="mt-4 bg-surface rounded-4 p-4 p-lg-5 shadow-sm d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-center">
 <div class="nx-span-lg-6 d-flex flex-column gap-3">
 <span class="text-primary fw-bold nx-label-sm text-uppercase">Thiết kế chuẩn hàng không vũ trụ</span>
 <h2 class="nx-font-display nx-headline-md fw-bold text-on-surface">
@@ -445,10 +445,10 @@
 </div>
 </div>
 <!-- Tab Content 2: Full Tech Specs Table -->
-<div class="tab-panel py-5 d-none" id="tab-specs">
+<div class="tab-panel py-4 d-none" id="tab-specs">
 <div class="bg-surface rounded-4 p-4 shadow-sm">
 <h3 class="nx-font-display nx-headline-sm fw-bold text-on-surface mb-4">Bảng thông số kỹ thuật tiêu chuẩn (GU605MZ)</h3>
-<div class="d-grid nx-cols-1 nx-cols-md-2 gap-x-8 gap-y-4 nx-body-md">
+<div class="d-grid nx-cols-1 nx-cols-md-2 gap-4 nx-body-md">
 <div class="d-flex align-items-center justify-content-between py-2 border-bottom border-surface">
 <span class="text-on-surface-variant fw-medium">Bộ xử lý (CPU)</span>
 <span class="text-on-surface fw-semibold text-end">Intel® Core™ Ultra 9 185H (16 Nhân 22 Luồng, 5.1GHz Turbo)</span>
@@ -493,7 +493,7 @@
 </div>
 </div>
 <!-- Tab Content 3: Real-World Gaming & Benchmark FPS -->
-<div class="tab-panel py-5 d-none" id="tab-benchmarks">
+<div class="tab-panel py-4 d-none" id="tab-benchmarks">
 <div class="bg-surface rounded-4 p-4 shadow-sm d-flex flex-column gap-4">
 <div>
 <h3 class="nx-font-display nx-headline-sm fw-bold text-on-surface">Thử nghiệm Benchmark Gaming thực tế (Độ phân giải 2560x1600)</h3>
@@ -507,7 +507,7 @@
 <span class="fw-bold text-on-surface">Cyberpunk 2077: Phantom Liberty (Ray Tracing Overdrive)</span>
 <span class="nx-font-display text-primary fw-bold">104 FPS</span>
 </div>
-<div class="w-100 bg-surface-high h-3 rounded-pill overflow-hidden">
+<div class="w-100 bg-surface-high rounded-pill overflow-hidden" style="height: 10px;">
 <div class="bg-primary h-100 rounded-pill nx-transition" style="width: 86%;"></div>
 </div>
 <span class="nx-body-sm text-outline">Siêu mượt mà, khung hình tối thiểu 88 FPS</span>
@@ -518,7 +518,7 @@
 <span class="fw-bold text-on-surface">Black Myth: Wukong (Cinematic Settings + Full RT)</span>
 <span class="nx-font-display text-primary fw-bold">96 FPS</span>
 </div>
-<div class="w-100 bg-surface-high h-3 rounded-pill overflow-hidden">
+<div class="w-100 bg-surface-high rounded-pill overflow-hidden" style="height: 10px;">
 <div class="bg-primary h-100 rounded-pill nx-transition" style="width: 79%;"></div>
 </div>
 <span class="nx-body-sm text-outline">Độ mượt đỉnh cao, màu sắc màn OLED tái tạo sắc nét</span>
@@ -529,7 +529,7 @@
 <span class="fw-bold text-on-surface">Forza Horizon 5 (Extreme Settings 240Hz)</span>
 <span class="nx-font-display text-secondary fw-bold">162 FPS</span>
 </div>
-<div class="w-100 bg-surface-high h-3 rounded-pill overflow-hidden">
+<div class="w-100 bg-surface-high rounded-pill overflow-hidden" style="height: 10px;">
 <div class="bg-secondary h-100 rounded-pill nx-transition" style="width: 95%;"></div>
 </div>
 <span class="nx-body-sm text-outline">Tận dụng trọn vẹn tần số quét màn hình 240Hz</span>
@@ -540,7 +540,7 @@
 <span class="fw-bold text-on-surface">Blender 4.1 Benchmark (Monster Scene)</span>
 <span class="nx-font-display text-primary fw-bold">2980 Samples/min</span>
 </div>
-<div class="w-100 bg-surface-high h-3 rounded-pill overflow-hidden">
+<div class="w-100 bg-surface-high rounded-pill overflow-hidden" style="height: 10px;">
 <div class="bg-primary h-100 rounded-pill nx-transition" style="width: 92%;"></div>
 </div>
 <span class="nx-body-sm text-outline">Thời gian render nhanh hơn 2.4 lần so với RTX 3080</span>
@@ -551,8 +551,8 @@
 </div>
 </section>
 <!-- Cross-Sell / Bundle & Save Section -->
-<section class="w-100 container-xl mx-auto px-3 px-md-4 py-5">
-<div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5 gap-3">
+<section class="w-100 container-xl mx-auto px-3 px-md-4 py-4">
+<div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-4 gap-3">
 <div>
 <div class="d-flex align-items-center gap-2 text-secondary fw-bold nx-label-sm text-uppercase">
 <span class="material-symbols-outlined nx-icon-16">loyalty</span>
@@ -568,7 +568,7 @@
 <!-- Accessory Item 1 -->
 <div class="bg-surface-lowest rounded-4 p-3 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="w-100 rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="w-100 nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-label-sm fw-bold px-2 py-1 rounded-pill">-25% Mua kèm</span>
 <img loading="lazy" alt="Studio shot of ASUS ROG Falchion RX Low Profile wireless mechanical keyboard glowing in crisp ice blue RGB on clean surf" class="w-100 h-100 nx-object-contain nx-transition" data-alt="Studio shot of ASUS ROG Falchion RX Low Profile wireless mechanical keyboard glowing in crisp ice blue RGB on clean surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA15nXQ8htL3K5Gxi2ksqerpbH57TmzLivsk9aU-Jh2bC2kk7MnjFiHF8fRJ8hTtiOITbBfLpnT6x7X1HOpRvMtnD4NYBgFUgOmC7f7myOA-asJtvGCMuXriW4n7f7LtseJXaqEdTC8D4RDJ985u_TsH56lj3fC50puzCymFIGIFKaoWGbw799JwQKW4tGqU10s2mRRebGCKPwn_Uw36Te8czUnz_PelIhTynoO9Q">
 </div>
@@ -580,7 +580,7 @@
 <span class="nx-font-display nx-price-card fw-bold text-primary">2.990.000₫</span>
 <span class="nx-body-sm text-outline text-decoration-line-through d-block">3.990.000₫</span>
 </div>
-<button aria-label="Tăng số lượng" class="nx-box-9 rounded-pill bg-surface-low d-flex align-items-center justify-content-center nx-transition">
+<button aria-label="Thêm phụ kiện vào giỏ" class="pdp-addon-btn nx-box-9 rounded-pill bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition">
 <span class="material-symbols-outlined nx-icon-20">add</span>
 </button>
 </div>
@@ -588,7 +588,7 @@
 <!-- Accessory Item 2 -->
 <div class="bg-surface-lowest rounded-4 p-3 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="w-100 rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="w-100 nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-label-sm fw-bold px-2 py-1 rounded-pill">-30% Mua kèm</span>
 <img loading="lazy" alt="Studio product photograph of ASUS ROG Delta S Wireless gaming headset with premium ear cushions and subtle cyan light st" class="w-100 h-100 nx-object-contain nx-transition" data-alt="Studio product photograph of ASUS ROG Delta S Wireless gaming headset with premium ear cushions and subtle cyan light strip on white surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Y6x0tEep6V8nodwsdzVYwWMAUoAebL0eWyYuoc7dJh0iAFhxHkPdyQJYXkvLdPgPV_FDat5K_pFT2VOwzSd4By8q_UgHD1QOyMVdUsLfzMRlqzlzyUIkM6u-XFwqi1z8DPiHwYpTdbmIj2vUpRaGiUIcmYE7WQSkLmp_vmCNvQZ1rjtCuzNdkkpbc3uxtNseSIRkJ-9gLw-98-DFP9iwKR-fr_F21bVO3bhSUQ">
 </div>
@@ -600,7 +600,7 @@
 <span class="nx-font-display nx-price-card fw-bold text-primary">3.490.000₫</span>
 <span class="nx-body-sm text-outline text-decoration-line-through d-block">4.990.000₫</span>
 </div>
-<button aria-label="Tăng số lượng" class="nx-box-9 rounded-pill bg-surface-low d-flex align-items-center justify-content-center nx-transition">
+<button aria-label="Thêm phụ kiện vào giỏ" class="pdp-addon-btn nx-box-9 rounded-pill bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition">
 <span class="material-symbols-outlined nx-icon-20">add</span>
 </button>
 </div>
@@ -608,7 +608,7 @@
 <!-- Accessory Item 3 -->
 <div class="bg-surface-lowest rounded-4 p-3 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="w-100 rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="w-100 nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-secondary text-on-secondary nx-label-sm fw-bold px-2 py-1 rounded-pill">-20% Mua kèm</span>
 <img loading="lazy" alt="High tech laptop cooling pad IETS GT600 with sealed chamber turbofan design and digital speed display." class="w-100 h-100 nx-object-contain nx-transition" data-alt="High tech laptop cooling pad IETS GT600 with sealed chamber turbofan design and digital speed display." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjCiuydL83XZ21n0om2WVf-WDmRFUyWWsWgYHq9Q3kvF7Dpbfb8FsrT7MUuR33cVzOsgE-H0PvB3HIqJgqESF9lBdQKvNOIKHdOnhY_cZGliBCVOiuMXV1CrBr73TpDjR80KM2VvtVMoAXU8clTW-11Qd6niZr9Hq-Gnyph7Zo75Y5EOTmHvIO8I3CMsxTtFJuG9qX2D1kvMM36MRakj4O5oNUMpm-5uEBNZYgCQ">
 </div>
@@ -620,7 +620,7 @@
 <span class="nx-font-display nx-price-card fw-bold text-primary">1.590.000₫</span>
 <span class="nx-body-sm text-outline text-decoration-line-through d-block">1.990.000₫</span>
 </div>
-<button aria-label="Tăng số lượng" class="nx-box-9 rounded-pill bg-surface-low d-flex align-items-center justify-content-center nx-transition">
+<button aria-label="Thêm phụ kiện vào giỏ" class="pdp-addon-btn nx-box-9 rounded-pill bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition">
 <span class="material-symbols-outlined nx-icon-20">add</span>
 </button>
 </div>
@@ -628,7 +628,7 @@
 <!-- Accessory Item 4 -->
 <div class="bg-surface-lowest rounded-4 p-3 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="w-100 rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="w-100 nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-primary text-on-primary nx-label-sm fw-bold px-2 py-1 rounded-pill">Hot Deal</span>
 <img loading="lazy" alt="Samsung 990 PRO 2TB NVMe PCIe 4.0 SSD with heatsink on clean white studio pedestal." class="w-100 h-100 nx-object-contain nx-transition" data-alt="Samsung 990 PRO 2TB NVMe PCIe 4.0 SSD with heatsink on clean white studio pedestal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD67dErYPCQBspwVEvvh106ZibTlGLlx-BAsjVnDVpDnb-OrWcKcmwfd5xy4nZmRZ9qWTio88oio0Ap7wqJXHytqFfe1LPP-yuec3gR0P0EA18qBhoeqKbVciieUGviFy9D3TvUK0xGOm6fIsmHZSSBXz8K4gHXPX5t_bAzC8kDr--UlEj8WBnDEPbpyjgU7NMx4UGJpXbSDI0nNC_7WffleDQt95n7YjBuE66l6g">
 </div>
@@ -640,7 +640,7 @@
 <span class="nx-font-display nx-price-card fw-bold text-primary">3.990.000₫</span>
 <span class="nx-body-sm text-outline text-decoration-line-through d-block">4.890.000₫</span>
 </div>
-<button aria-label="Tăng số lượng" class="nx-box-9 rounded-pill bg-surface-low d-flex align-items-center justify-content-center nx-transition">
+<button aria-label="Thêm phụ kiện vào giỏ" class="pdp-addon-btn nx-box-9 rounded-pill bg-primary-soft text-primary d-flex align-items-center justify-content-center nx-transition">
 <span class="material-symbols-outlined nx-icon-20">add</span>
 </button>
 </div>
@@ -648,12 +648,12 @@
 </div>
 </section>
 <!-- Customer Reviews & Community Feedback Section -->
-<section class="w-100 bg-surface-lowest py-5" id="reviews">
+<section class="w-100 bg-surface-lowest py-4" id="reviews">
 <div class="container-xl mx-auto px-3 px-md-4">
 <div class="d-flex flex-column gap-4">
 <!-- Ratings Overview Card -->
 <div class="bg-surface rounded-4 p-4 shadow-sm d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-center">
-<div class="nx-span-lg-4 d-flex flex-column align-items-center justify-content-center text-center lg:border-r border-surface lg:pe-5">
+<div class="nx-span-lg-4 d-flex flex-column align-items-center justify-content-center text-center pe-lg-4">
 <span class="nx-font-display nx-display fw-bolder text-on-surface">4.9</span>
 <div class="d-flex text-secondary nx-icon-24 my-1">
 <span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
@@ -671,35 +671,35 @@
 <div class="nx-span-lg-8 d-flex flex-column gap-2">
 <div class="d-flex align-items-center gap-3 nx-body-sm">
 <span class="nx-w-12 text-on-surface fw-semibold flex-shrink-0">5 Sao</span>
-<div class="flex-grow-1 bg-surface-high h-2.5 rounded-pill overflow-hidden">
+<div class="flex-grow-1 bg-surface-high rounded-pill overflow-hidden" style="height: 8px;">
 <div class="bg-secondary h-100 rounded-pill" style="width: 92%;"></div>
 </div>
 <span class="nx-w-10 text-outline text-end fw-medium">118</span>
 </div>
 <div class="d-flex align-items-center gap-3 nx-body-sm">
 <span class="nx-w-12 text-on-surface fw-semibold flex-shrink-0">4 Sao</span>
-<div class="flex-grow-1 bg-surface-high h-2.5 rounded-pill overflow-hidden">
+<div class="flex-grow-1 bg-surface-high rounded-pill overflow-hidden" style="height: 8px;">
 <div class="bg-secondary h-100 rounded-pill" style="width: 6%;"></div>
 </div>
 <span class="nx-w-10 text-outline text-end fw-medium">8</span>
 </div>
 <div class="d-flex align-items-center gap-3 nx-body-sm">
 <span class="nx-w-12 text-on-surface fw-semibold flex-shrink-0">3 Sao</span>
-<div class="flex-grow-1 bg-surface-high h-2.5 rounded-pill overflow-hidden">
+<div class="flex-grow-1 bg-surface-high rounded-pill overflow-hidden" style="height: 8px;">
 <div class="bg-secondary h-100 rounded-pill" style="width: 2%;"></div>
 </div>
 <span class="nx-w-10 text-outline text-end fw-medium">2</span>
 </div>
 <div class="d-flex align-items-center gap-3 nx-body-sm">
 <span class="nx-w-12 text-on-surface fw-semibold flex-shrink-0">2 Sao</span>
-<div class="flex-grow-1 bg-surface-high h-2.5 rounded-pill overflow-hidden">
+<div class="flex-grow-1 bg-surface-high rounded-pill overflow-hidden" style="height: 8px;">
 <div class="bg-secondary h-100 rounded-pill" style="width: 0%;"></div>
 </div>
 <span class="nx-w-10 text-outline text-end fw-medium">0</span>
 </div>
 <div class="d-flex align-items-center gap-3 nx-body-sm">
 <span class="nx-w-12 text-on-surface fw-semibold flex-shrink-0">1 Sao</span>
-<div class="flex-grow-1 bg-surface-high h-2.5 rounded-pill overflow-hidden">
+<div class="flex-grow-1 bg-surface-high rounded-pill overflow-hidden" style="height: 8px;">
 <div class="bg-secondary h-100 rounded-pill" style="width: 0%;"></div>
 </div>
 <span class="nx-w-10 text-outline text-end fw-medium">0</span>
@@ -768,7 +768,7 @@
 <div class="bg-surface rounded-4 p-4 shadow-sm d-flex flex-column gap-3">
 <div class="d-flex align-items-center justify-content-between">
 <div class="d-flex align-items-center gap-3">
-<div class="nx-box-10 rounded-pill bg-secondary/20 text-secondary fw-bold d-flex align-items-center justify-content-center">
+<div class="nx-box-10 rounded-pill bg-secondary-soft text-secondary fw-bold d-flex align-items-center justify-content-center">
                   TM
                 </div>
 <div>
@@ -822,7 +822,7 @@
 <span class="nx-w-5 nx-h-5 rounded-pill bg-primary text-white d-flex align-items-center justify-content-center nx-fs-xs">H</span>
 <span>Máy có nâng cấp được thêm SSD và RAM không shop?</span>
 </div>
-<div class="pl-7 nx-body-md text-on-surface-variant d-flex flex-column gap-1 border-primary ml-2.5">
+<div class="ps-3 ms-2 border-start border-2 border-primary nx-body-md text-on-surface-variant d-flex flex-column gap-1">
 <div class="d-flex align-items-center gap-2">
 <span class="text-primary fw-bold nx-label-md">Chuyên viên NEXUS Support:</span>
 <span class="nx-body-sm text-outline">Trả lời 1 giờ trước</span>
@@ -836,8 +836,8 @@
 </div>
 </section>
 <!-- Similar Flagship Recommendations (Alternative Picks) -->
-<section class="w-100 container-xl mx-auto px-3 px-md-4 py-5">
-<div class="d-flex align-items-center justify-content-between mb-5">
+<section class="w-100 container-xl mx-auto px-3 px-md-4 py-4">
+<div class="d-flex align-items-center justify-content-between mb-4">
 <div>
 <span class="text-primary fw-bold nx-label-sm text-uppercase">Cùng phân khúc cao cấp</span>
 <h2 class="nx-font-display nx-headline-md fw-bold text-on-surface">
@@ -853,7 +853,7 @@
 <!-- Similar Item 1 -->
 <div class="bg-surface-lowest rounded-4 p-4 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-surface-highest text-primary fw-bold nx-label-sm px-2 py-1 rounded-pill">Lenovo Legion</span>
 <img loading="lazy" alt="Front view of Lenovo Legion Pro 7i gaming laptop with sharp angular chassis, dual-fan vents, glowing Legion logo." class="w-100 h-100 nx-object-contain nx-transition" data-alt="Front view of Lenovo Legion Pro 7i gaming laptop with sharp angular chassis, dual-fan vents, glowing Legion logo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq-MJJof3xhqdBSUgFIRLuNPZV7sBeo1WC3XVdEu9_Wuvfv4KJgLkg90_ZqtpdEk6xVAAJ7iQ6ooW_AbV1m2VC4X9KC3h-SMn3RtY_XQvrkwm7Mq9tT9aCeupzStu4bSPK-BwEGkZS7lrboepjc_0A7cQ71CqCjwssxJPCqaMMFsjWqV808TjOzyFsweNln6bNkn_sUHA2mKZEwjIhkwAah9vy7DHM34MyxdVPEw">
 </div>
@@ -874,7 +874,7 @@
 <!-- Similar Item 2 -->
 <div class="bg-surface-lowest rounded-4 p-4 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-surface-highest text-primary fw-bold nx-label-sm px-2 py-1 rounded-pill">Razer Blade</span>
 <img loading="lazy" alt="Studio photo of matte black anodized aluminum Razer Blade 16 gaming laptop open with green RGB keyboard and dual-mode mi" class="w-100 h-100 nx-object-contain nx-transition" data-alt="Studio photo of matte black anodized aluminum Razer Blade 16 gaming laptop open with green RGB keyboard and dual-mode mini-LED screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-wDg5cldvi8HnFxlhx-XtHPzW9H3jSTP-rgi6L0vIFpt8X2EwDsgRME8-LsHMMuhylwljEB4f-17Z0TLrVNtvvdtmdbwtqPQv14oP3JxLsHzDnLimtouZ6TmmpaC_FR1ndPR_IsO3ix1CR_zfNC5sWp4LhBk2QXlPPEQXLV2PzEoiZf7q-5PogfDtbxAPhMdFVG_FsoH_2S_k7-yNjXizPNKk26ypRjPqh98NHw">
 </div>
@@ -895,7 +895,7 @@
 <!-- Similar Item 3 -->
 <div class="bg-surface-lowest rounded-4 p-4 shadow-sm d-flex flex-column justify-content-between group">
 <div>
-<div class="rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
+<div class="nx-card-media rounded-4 bg-surface-low mb-3 d-flex align-items-center justify-content-center p-3 position-relative overflow-hidden">
 <span class="position-absolute top-0 mt-2 start-0 ms-2 bg-surface-highest text-primary fw-bold nx-label-sm px-2 py-1 rounded-pill">Dell XPS Premium</span>
 <img loading="lazy" alt="High tech minimalist photo of Dell XPS 16 platinum silver laptop with zero-lattice keyboard, invisible glass haptic trac" class="w-100 h-100 nx-object-contain nx-transition" data-alt="High tech minimalist photo of Dell XPS 16 platinum silver laptop with zero-lattice keyboard, invisible glass haptic trackpad and edge-to-edge 4K OLED display." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL32LG0QQetcgY0kJzmBvIx5cgY3PAlKzosp0oXdumA5LfpZXxdvyiFuNi0RfcfvhI3n7xWPmopU61322CMRHAR5yzuEpLgymmGASN5LHVUNWsmMNXtf_v71ioG7FbVDzRF4Xdcv-wjJXgqZSX9Qi8Z-KkItbZOaJhxqZc8iQJJauoTJO3MkOKo78bNxCkdZ9Lr7hT-v01lO1MMudA7mrQEfirOxCwqxV8TOzJyQ">
 </div>
