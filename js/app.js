@@ -1,8 +1,11 @@
 // NEXUS TECH — Global Application Controller (Bootstrap 5 + Navigation, Header, Modals, Toast)
 (function (window, document) {
-  const isInsidePagesDir = window.location.pathname.replace(/\\/g, "/").includes("/pages/");
-  const ROOT_PREFIX = isInsidePagesDir ? "../" : "./";
-  const PAGES_PREFIX = isInsidePagesDir ? "./" : "./pages/";
+  const normPath = window.location.pathname.replace(/\\/g, "/");
+  const isInsidePagesDir = normPath.includes("/pages/");
+  const isInsideAreaDir = normPath.includes("/area/");
+  const ROOT_PREFIX = isInsidePagesDir || isInsideAreaDir ? "../" : "./";
+  const PAGES_PREFIX = isInsidePagesDir ? "./" : ROOT_PREFIX + "pages/";
+  const AREA_PREFIX = isInsideAreaDir ? "./" : ROOT_PREFIX + "area/";
 
   const ROUTE_MAP = {
     "trang-chu": ROOT_PREFIX + "index.html",
@@ -32,7 +35,9 @@
     "tong-quan-tai-khoan": PAGES_PREFIX + "account.html",
     "tra-cuu-don-hang": PAGES_PREFIX + "order-tracking.html",
     "lich-su-mua-hang": PAGES_PREFIX + "order-history.html",
-    "so-dia-chi": PAGES_PREFIX + "address-book.html"
+    "so-dia-chi": PAGES_PREFIX + "address-book.html",
+    admin: AREA_PREFIX + "admin.html",
+    "quan-tri": AREA_PREFIX + "admin.html"
   };
 
   function pageUrl(key) {

@@ -1157,3 +1157,89 @@ main article .d-flex.align-items-baseline {
   background-color: rgba(2, 132, 199, 0.05) !important;
   box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.16) !important;
 }
+
+/* ===== NEXUS TECH Admin Portal Layout ===== */
+.nx-admin-shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: #f8fafc;
+}
+
+.nx-admin-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #091529 0%, #0d2240 60%, #0b2c52 100%);
+  color: #ffffff;
+  border-right: 1px solid rgba(56, 189, 248, 0.18);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.nx-admin-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.68rem 0.9rem;
+  border-radius: 0.65rem;
+  color: rgba(226, 232, 240, 0.82);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.nx-admin-nav-btn:hover {
+  background-color: rgba(56, 189, 248, 0.12);
+  color: #ffffff;
+}
+
+.nx-admin-nav-btn.active {
+  background: linear-gradient(90deg, rgba(2, 132, 199, 0.95) 0%, rgba(14, 165, 233, 0.85) 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 6px 16px -6px rgba(2, 132, 199, 0.6);
+}
+
+.nx-admin-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  height: 100%;
+  flex: 1 1 0;
+}
+
+.nx-admin-bar {
+  width: 100%;
+  max-width: 38px;
+  border-radius: 0.5rem 0.5rem 0.25rem 0.25rem;
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+  transition: height 0.35s ease, filter 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.nx-admin-bar:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.nx-admin-bar.is-peak {
+  background: linear-gradient(180deg, #fb923c 0%, #ea580c 100%);
+}
+
+@media (max-width: 991.98px) {
+  .nx-admin-sidebar {
+    position: fixed;
+    left: -280px;
+    z-index: 1045;
+    transition: left 0.25s ease;
+  }
+  .nx-admin-sidebar.open {
+    left: 0;
+  }
+}

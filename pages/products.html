@@ -58,50 +58,42 @@
             Xem tất cả các hãng <span class="material-symbols-outlined nx-icon-14">arrow_forward</span>
 </a>
 </div>
-<div class="d-flex align-items-center gap-2 overflow-x-auto pb-2">
-<button class="px-3 py-2 rounded-4 bg-primary text-on-primary nx-label-md fw-bold flex-shrink-0 shadow-sm d-flex align-items-center gap-2 nx-transition">
+<div class="d-flex align-items-center gap-2 overflow-x-auto pb-2" id="brandFilterBar">
+<button class="brand-filter-btn active px-3 py-2 rounded-4 bg-primary text-on-primary nx-label-md fw-bold flex-shrink-0 shadow-sm d-flex align-items-center gap-2 nx-transition" data-brand="all" type="button">
 <span>Tất cả thương hiệu</span>
-<span class="bg-white-soft text-on-primary px-1 py-1 rounded-pill nx-icon-14 fw-semibold">142</span>
+<span class="bg-white-soft text-on-primary px-2 py-0 rounded-pill nx-label-sm fw-semibold">12</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bolder fst-italic text-secondary nx-icon-14">ROG</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="asus" type="button">
+<span class="fw-bolder fst-italic text-secondary nx-label-sm">ROG</span>
 <span>ASUS ROG</span>
-<span class="text-outline nx-icon-14">34</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bolder text-primary nx-icon-14">LEGION</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="lenovo" type="button">
+<span class="fw-bolder text-primary nx-label-sm">LEGION</span>
 <span>Lenovo Legion</span>
-<span class="text-outline nx-icon-14">28</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="razer" type="button">
 <span class="material-symbols-outlined text-success nx-icon-16">sports_esports</span>
 <span>Razer Blade</span>
-<span class="text-outline nx-icon-14">11</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bold text-on-surface nx-icon-14">DELL</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="dell" type="button">
+<span class="fw-bold text-on-surface nx-label-sm">DELL</span>
 <span>Alienware &amp; XPS</span>
-<span class="text-outline nx-icon-14">19</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="macbook" type="button">
 <span class="material-symbols-outlined text-on-surface nx-icon-16">desktop_mac</span>
 <span>Apple MacBook Pro</span>
-<span class="text-outline nx-icon-14">16</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bold text-danger nx-icon-14">MSI</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="msi" type="button">
+<span class="fw-bold text-danger nx-label-sm">MSI</span>
 <span>MSI Gaming</span>
-<span class="text-outline nx-icon-14">17</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bold text-primary nx-icon-14">PREDATOR</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="acer" type="button">
+<span class="fw-bold text-primary nx-label-sm">PREDATOR</span>
 <span>Acer Predator</span>
-<span class="text-outline nx-icon-14">9</span>
 </button>
-<button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2">
-<span class="fw-bold text-accent-purple nx-icon-14">OMEN</span>
+<button class="brand-filter-btn px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition d-flex align-items-center gap-2" data-brand="hp" type="button">
+<span class="fw-bold text-accent-purple nx-label-sm">OMEN</span>
 <span>HP Omen</span>
-<span class="text-outline nx-icon-14">8</span>
 </button>
 </div>
 </div>
@@ -136,7 +128,7 @@
 </div>
 </section>
 <!-- Main Catalog Area: 2-Column Responsive Layout -->
-<section class="container-xl mx-auto px-3 px-md-4 py-5 w-100">
+<section class="container-xl mx-auto px-3 px-md-4 py-4 w-100">
 <div class="d-flex flex-column flex-lg-row gap-4 align-items-start">
 <!-- LEFT COLUMN: Advanced Filter Sidebar -->
 <aside class="nx-sidebar-lg flex-shrink-0 nx-space-y-4 nx-sticky-sidebar">
@@ -254,7 +246,7 @@
 </label>
 </div>
 </div>
-<div class="h-px bg-surface-container"></div>
+<div class="border-top border-surface"></div>
 <!-- CPU & NPU AI Engine -->
 <div class="nx-space-y-3">
 <div class="d-flex align-items-center justify-content-between">
@@ -292,7 +284,7 @@
 </label>
 </div>
 </div>
-<div class="h-px bg-surface-container"></div>
+<div class="border-top border-surface"></div>
 <!-- RAM Selection -->
 <div class="nx-space-y-3">
 <div class="d-flex align-items-center justify-content-between">
@@ -303,9 +295,9 @@
 <button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold text-center nx-transition">
                 16GB
               </button>
-<button class="px-3 py-2 rounded-4 bg-primary text-on-primary nx-label-md fw-bold text-center shadow-sm position-relative">
+<button class="px-3 py-2 rounded-4 bg-primary text-on-primary nx-label-md fw-bold text-center shadow-sm position-relative" type="button">
                 32GB
-                <span class="position-absolute px-1 py-0.2 bg-secondary text-white nx-icon-14 rounded-pill fw-bold">HOT</span>
+                <span class="position-absolute top-0 end-0 translate-middle-y me-1 px-2 py-0 bg-secondary text-white rounded-pill fw-bold" style="font-size: 10px;">HOT</span>
 </button>
 <button class="px-3 py-2 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold text-center nx-transition">
                 64GB
@@ -315,7 +307,7 @@
               </button>
 </div>
 </div>
-<div class="h-px bg-surface-container"></div>
+<div class="border-top border-surface"></div>
 <!-- Màn hình & Tần số quét -->
 <div class="nx-space-y-3">
 <div class="d-flex align-items-center justify-content-between">
@@ -353,7 +345,7 @@
 </label>
 </div>
 </div>
-<div class="h-px bg-surface-container"></div>
+<div class="border-top border-surface"></div>
 <!-- Tính năng cao cấp khác -->
 <div class="nx-space-y-3">
 <div class="d-flex align-items-center justify-content-between">
@@ -381,20 +373,17 @@
 </div>
 </div>
 <!-- Sidebar Promo Card Banner -->
-<div class="nx-hero-gradient p-4 rounded-4 text-on-primary shadow position-relative overflow-hidden">
+<div class="nx-hero-navy p-4 rounded-4 text-white shadow position-relative overflow-hidden">
 <div class="position-relative z-1 nx-space-y-2">
-<span class="d-inline-block px-2 py-1 rounded-pill bg-white-soft nx-label-sm text-uppercase fw-bold">ĐẶC QUYỀN NEXUS</span>
-<h4 class="nx-font-display nx-title-md fw-bold lh-sm">Cân màu màn hình SpyderX Elite Trọn Đời</h4>
-<p class="nx-body-sm text-on-primary-container lh-base">
+<span class="d-inline-block px-2 py-1 rounded-pill nx-label-sm text-uppercase fw-bold" style="background: rgba(56, 189, 248, 0.2); color: #7dd3fc; border: 1px solid rgba(125, 211, 252, 0.35);">ĐẶC QUYỀN NEXUS</span>
+<h4 class="nx-font-display nx-title-md fw-bold text-white lh-sm mb-0" style="color: #ffffff !important;">Cân màu màn hình SpyderX Elite Trọn Đời</h4>
+<p class="nx-body-sm lh-base mb-0" style="color: rgba(226, 232, 240, 0.84);">
               Tặng gói cân màu màn hình chuẩn Delta E &lt; 1 chuyên nghiệp cho đồ họa và game thủ.
             </p>
-<button class="mt-2 w-100 py-2 bg-white text-primary rounded-4 nx-label-md fw-bold nx-transition shadow">
+<button class="mt-2 w-100 py-2 bg-white text-primary rounded-4 nx-label-md fw-bold nx-transition shadow-sm" type="button">
               Đặt lịch trải nghiệm
             </button>
 </div>
-<span class="material-symbols-outlined position-absolute nx-icon-32 text-white/10 pe-none user-select-none">
-            palette
-          </span>
 </div>
 </aside>
 <!-- RIGHT COLUMN: Toolbar, Product Grid & Pagination -->
@@ -402,21 +391,21 @@
 <!-- Toolbar: Sort bar + Toggles + View mode -->
 <div class="bg-surface-lowest p-3 rounded-4 shadow-sm d-flex flex-column flex-md-row align-items-stretch align-items-md-center justify-content-between gap-3">
 <!-- Sort pills -->
-<div class="d-flex align-items-center gap-1 overflow-x-auto pb-1 pb-md-0">
+<div class="d-flex align-items-center gap-1 overflow-x-auto pb-1 pb-md-0" id="sortPillsBar">
 <span class="nx-label-sm text-outline text-uppercase me-2 flex-shrink-0">Xếp theo:</span>
-<button class="px-3 py-1 rounded-4 bg-primary text-on-primary nx-label-md fw-bold flex-shrink-0 shadow-sm">
+<button class="sort-pill-btn active px-3 py-1 rounded-4 bg-primary text-on-primary nx-label-md fw-bold flex-shrink-0 shadow-sm" data-sort="featured" type="button">
               Bán chạy nhất
             </button>
-<button class="px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition">
+<button class="sort-pill-btn px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition" data-sort="price-asc" type="button">
               Giá thấp đến cao
             </button>
-<button class="px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition">
+<button class="sort-pill-btn px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition" data-sort="price-desc" type="button">
               Giá cao đến thấp
             </button>
-<button class="px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition">
+<button class="sort-pill-btn px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-on-surface nx-label-md fw-semibold flex-shrink-0 nx-transition" data-sort="newest" type="button">
               Mới nhất 2025
             </button>
-<button class="px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-secondary nx-label-md fw-bold flex-shrink-0 nx-transition">
+<button class="sort-pill-btn px-3 py-1 rounded-4 bg-surface-container nx-hover-bg-high text-secondary nx-label-md fw-bold flex-shrink-0 nx-transition" data-sort="discount" type="button">
               Ưu đãi % cao
             </button>
 </div>
@@ -431,17 +420,17 @@
 </label>
 <div class="nx-h-4 bg-surface-container" style="width: 1px;"></div>
 <div class="d-flex align-items-center bg-surface-low p-1 rounded-4">
-<button aria-label="Xem dạng lưới" class="p-1 rounded-3 bg-surface-lowest text-primary shadow-sm d-flex align-items-center justify-content-center">
+<button aria-label="Xem dạng lưới" class="p-1 rounded-3 bg-surface-lowest text-primary shadow-sm d-flex align-items-center justify-content-center" id="viewGridBtn" type="button">
 <span class="material-symbols-outlined nx-icon-18">grid_view</span>
 </button>
-<button aria-label="Xem dạng danh sách" class="p-1 rounded-3 text-outline d-flex align-items-center justify-content-center nx-transition">
+<button aria-label="Xem dạng danh sách" class="p-1 rounded-3 text-outline d-flex align-items-center justify-content-center nx-transition" id="viewListBtn" type="button">
 <span class="material-symbols-outlined nx-icon-18">view_list</span>
 </button>
 </div>
 </div>
 </div>
 <!-- 12 Product Cards Grid -->
-<div class="d-grid nx-cols-1 nx-cols-md-2 nx-cols-xl-3 gap-4">
+<div class="d-grid nx-cols-1 nx-cols-md-2 nx-cols-xl-3 gap-4" id="productsCatalogGrid">
 <!-- Card 1: ASUS ROG Zephyrus G16 (2025) -->
 <div class="group bg-surface-lowest rounded-4 p-3 shadow-sm nx-hover-lift nx-transition d-flex flex-column justify-content-between position-relative overflow-hidden">
 <div>
@@ -1117,7 +1106,7 @@
 </div>
 </section>
 <!-- Bottom Advisory Banner & Technical FAQ Section -->
-<section class="container-xl mx-auto px-3 px-md-4 pb-16 w-100 nx-space-y-5">
+<section class="container-xl mx-auto px-3 px-md-4 pb-4 w-100 nx-space-y-4">
 <!-- Pro Advisory Banner -->
 <div class="nx-soft-gradient rounded-5 p-4 p-lg-4 shadow-sm border border-primary-soft d-flex flex-column flex-lg-row align-items-center justify-content-between gap-4">
 <div class="d-flex align-items-center gap-3">
